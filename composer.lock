@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d968261402a04dcaa19fa499d83b3046",
+    "content-hash": "77fcde3278604869071de163f23ed2c4",
     "packages": [
         {
             "name": "composer/ca-bundle",
@@ -2892,16 +2892,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.22.11",
+            "version": "0.22.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "19505bb00c2624a7406de9b1b94c399c09d69d70"
+                "reference": "2e2bc0166a56f10bf0d60d2e81204ab173a439bc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/19505bb00c2624a7406de9b1b94c399c09d69d70",
-                "reference": "19505bb00c2624a7406de9b1b94c399c09d69d70",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/2e2bc0166a56f10bf0d60d2e81204ab173a439bc",
+                "reference": "2e2bc0166a56f10bf0d60d2e81204ab173a439bc",
                 "shasum": ""
             },
             "require": {
@@ -2958,7 +2958,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.22.11"
+                "source": "https://github.com/boundwize/structarmed/tree/0.22.24"
             },
             "funding": [
                 {
@@ -2966,8 +2966,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-25T16:19:43+00:00",
-            "published-time": "2026-11-25T16:20:13+00:00"
+            "time": "2026-12-02T04:19:45+00:00",
+            "published-time": "2026-12-02T04:20:17+00:00"
         },
         {
             "name": "fidry/cpu-core-counter",
